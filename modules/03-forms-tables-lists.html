@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>القسم 03: النماذج والجداول والقوائم | أكاديمية ويب كرافت</title>
+    <script src="../assets/js/tailwind/tailwindcss_3.4.17.js"></script>
+    <script src="../assets/js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="../assets/css/main.css" />
+    <link rel="stylesheet" href="../assets/css/fonts.css" />
+    <link rel="stylesheet" href="../assets/css/font-awesome/all.min.css" />
+  </head>
+  <body
+    class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100 transition-colors duration-300"
+  >
+    <!-- NAVBAR -->
+    <nav class="fixed w-full z-50 glass shadow-sm">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16"
+      >
+        <a href="../index.html" class="flex items-center gap-3 group">
+          <div
+            class="w-10 h-10 bg-gradient-to-br from-success to-primary rounded-lg flex items-center justify-center text-white text-xl shadow-lg group-hover:scale-110 transition-transform"
+          >
+            <i class="fa-solid fa-layer-group"></i>
+          </div>
+          <div>
+            <span class="font-bold text-xl block leading-none">ويب كرافت</span
+            ><span class="text-xs text-slate-500 dark:text-slate-400"
+              >القسم 03 من 09</span
+            >
+          </div>
+        </a>
+        <div class="flex items-center gap-3">
+          <a
+            href="../index.html"
+            class="hidden sm:flex items-center gap-2 text-sm font-medium hover:text-success transition-colors"
+            ><i class="fa-solid fa-arrow-right"></i>
+            <span>العودة للمسار</span></a
+          >
+          <button
+            id="theme-toggle"
+            class="p-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors"
+          >
+            <i class="fa-solid fa-moon dark:hidden"></i
+            ><i class="fa-solid fa-sun hidden dark:block text-yellow-400"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section
+      class="pt-32 pb-12 px-4 bg-gradient-to-br from-success/5 via-primary/5 to-accent/5"
+    >
+      <div class="max-w-5xl mx-auto fade-in">
+        <div class="flex items-center gap-2 text-sm text-slate-500 mb-6">
+          <a href="../index.html" class="hover:text-success">الرئيسية</a
+          ><i class="fa-solid fa-chevron-left text-xs"></i>
+          <a href="02-semantic-html.html" class="hover:text-success">القسم 02</a
+          ><i class="fa-solid fa-chevron-left text-xs"></i>
+          <span class="text-success font-bold">القسم 03</span>
+        </div>
+        <div class="flex items-center gap-4 mb-4">
+          <div
+            class="w-16 h-16 bg-success/10 rounded-2xl flex items-center justify-center"
+          >
+            <i class="fa-solid fa-table-list text-3xl text-success"></i>
+          </div>
+          <div>
+            <div class="text-sm font-bold text-success mb-1">القسم الثالث</div>
+            <h1 class="text-3xl md:text-5xl font-black">
+              النماذج والجداول والقوائم
+            </h1>
+          </div>
+        </div>
+        <p
+          class="text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl"
+        >
+          تعلم المنظومات المتكاملة: نماذج تفاعلية، جداول بيانات دقيقة، وقوائم
+          منظمة.
+        </p>
+      </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main class="py-12 px-4">
+      <div class="max-w-5xl mx-auto">
+        <!-- Step Indicator -->
+        <div class="step-indicator mb-12 fade-in">
+          <div class="step active" data-step="1">
+            <div class="step-circle">1</div>
+            <div class="text-xs mt-2 font-medium">النظرية</div>
+          </div>
+          <div class="step" data-step="2">
+            <div class="step-circle">2</div>
+            <div class="text-xs mt-2 font-medium">التطبيق</div>
+          </div>
+          <div class="step" data-step="3">
+            <div class="step-circle">3</div>
+            <div class="text-xs mt-2 font-medium">المشروع</div>
+          </div>
+          <div class="step" data-step="4">
+            <div class="step-circle">4</div>
+            <div class="text-xs mt-2 font-medium">الاختبار</div>
+          </div>
+        </div>
+
+        <!-- THEORY SECTION -->
+        <section id="theory" class="mb-16 fade-in">
+          <h2 class="text-2xl font-bold mb-6 flex items-center gap-3">
+            <i class="fa-solid fa-book-open text-success"></i
+            ><span>1. النظرية: منظومات HTML</span>
+          </h2>
+
+          <div
+            class="glass rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-700 mb-8"
+          >
+            <h3 class="text-xl font-bold mb-4">القوائم</h3>
+            <div class="grid md:grid-cols-3 gap-4">
+              <div
+                class="bg-slate-50 dark:bg-slate-800 p-4 rounded-lg border-t-4 border-primary"
+              >
+                <h4 class="font-bold mb-2">
+                  <code class="inline">&lt;ul&gt;</code>
+                </h4>
+                <p class="text-xs text-slate-600 dark:text-slate-400 mb-2">
+                  قائمة غير مرتبة (نقطية).
+                </p>
+                <pre
+                  class="code-block bg-slate-900 text-slate-300 p-2 rounded text-xs"
+                ><code>&lt;ul&gt;
+  &lt;li&gt;عنصر 1&lt;/li&gt;
+  &lt;li&gt;عنصر 2&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+              </div>
+              <div
+                class="bg-slate-50 dark:bg-slate-800 p-4 rounded-lg border-t-4 border-purple"
+              >
+                <h4 class="font-bold mb-2">
+                  <code class="inline">&lt;ol&gt;</code>
+                </h4>
+                <p class="text-xs text-slate-600 dark:text-slate-400 mb-2">
+                  قائمة مرتبة (رقمية).
+                </p>
+                <pre
+                  class="code-block bg-slate-900 text-slate-300 p-2 rounded text-xs"
+                ><code>&lt;ol&gt;
+  &lt;li&gt;الأول&lt;/li&gt;
+  &lt;li&gt;الثاني&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+              </div>
+              <div
+                class="bg-slate-50 dark:bg-slate-800 p-4 rounded-lg border-t-4 border-success"
+              >
+                <h4 class="font-bold mb-2">
+                  <code class="inline">&lt;dl&gt;</code>
+                </h4>
+                <p class="text-xs text-slate-600 dark:text-slate-400 mb-2">
+                  قائمة وصف (مفتاح وقيمة).
+                </p>
+                <pre
+                  class="code-block bg-slate-900 text-slate-300 p-2 rounded text-xs"
+                ><code>&lt;dl&gt;
+  &lt;dt&gt;HTML&lt;/dt&gt;
+  &lt;dd&gt;لغة ترميز&lt;/dd&gt;
+&lt;/dl&gt;</code></pre>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="glass rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-700 mb-8"
+          >
+            <h3 class="text-xl font-bold mb-4">الجداول</h3>
+            <div
+              class="bg-danger/5 border-r-4 border-danger p-4 rounded-lg mb-4"
+            >
+              <p class="text-sm font-bold text-danger mb-1">⚠️ تحذير:</p>
+              <p class="text-sm text-slate-700 dark:text-slate-300">
+                الجداول مخصصة فقط للبيانات المجدولة، وليس للتخطيط!
+              </p>
+            </div>
+            <pre
+              class="code-block bg-slate-900 text-slate-300 p-4 rounded-lg text-xs"
+            ><code>&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;الاسم&lt;/th&gt;&lt;th&gt;العمر&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;أحمد&lt;/td&gt;&lt;td&gt;25&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+          </div>
+
+          <div
+            class="glass rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-700"
+          >
+            <h3 class="text-xl font-bold mb-4">النماذج</h3>
+            <div
+              class="bg-success/5 border-r-4 border-success p-4 rounded-lg mb-4"
+            >
+              <p class="text-sm font-bold text-success mb-1">
+                🔑 القاعدة الذهبية:
+              </p>
+              <p class="text-sm text-slate-700 dark:text-slate-300">
+                يجب أن تتطابق <code class="inline">for</code> في
+                <code class="inline">&lt;label&gt;</code> مع
+                <code class="inline">id</code> في
+                <code class="inline">&lt;input&gt;</code>.
+              </p>
+            </div>
+            <pre
+              class="code-block bg-slate-900 text-slate-300 p-4 rounded-lg text-xs"
+            ><code>&lt;form&gt;
+  &lt;label for="email"&gt;البريد:&lt;/label&gt;
+  &lt;input type="email" id="email" name="email" required&gt;
+  &lt;button type="submit"&gt;إرسال&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+          </div>
+        </section>
+
+        <!-- PLAYGROUND SECTION -->
+        <section id="playground" class="mb-16 fade-in">
+          <h2 class="text-2xl font-bold mb-6 flex items-center gap-3">
+            <i class="fa-solid fa-flask text-success"></i
+            ><span>2. المعمل التفاعلي</span>
+          </h2>
+          <div
+            class="glass rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-700"
+          >
+            <div class="playground-container">
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-sm font-bold text-slate-500">المحرر</span
+                  ><button
+                    id="reset-code"
+                    class="text-xs px-3 py-1 bg-slate-200 dark:bg-slate-700 hover:bg-success hover:text-white rounded transition-colors"
+                  >
+                    <i class="fa-solid fa-rotate-right ml-1"></i> إعادة تعيين
+                  </button>
+                </div>
+                <textarea
+                  id="html-editor"
+                  class="playground-editor w-full"
+                  spellcheck="false"
+                  dir="ltr"
+                >
+&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;نموذج تسجيل&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h2&gt;نموذج تسجيل&lt;/h2&gt;
+    &lt;form&gt;
+        &lt;label for="username"&gt;اسم المستخدم:&lt;/label&gt;
+        &lt;input type="text" id="username" required&gt;
+        &lt;br&gt;&lt;br&gt;
+        &lt;label for="email"&gt;البريد:&lt;/label&gt;
+        &lt;input type="email" id="email" required&gt;
+        &lt;br&gt;&lt;br&gt;
+        &lt;button type="submit"&gt;إرسال&lt;/button&gt;
+    &lt;/form&gt;
+
+    &lt;h3&gt;جدول المستخدمين&lt;/h3&gt;
+    &lt;table border="1"&gt;
+        &lt;thead&gt;
+            &lt;tr&gt;&lt;th&gt;الاسم&lt;/th&gt;&lt;th&gt;الدور&lt;/th&gt;&lt;/tr&gt;
+        &lt;/thead&gt;
+        &lt;tbody&gt;
+            &lt;tr&gt;&lt;td&gt;أحمد&lt;/td&gt;&lt;td&gt;مطور&lt;/td&gt;&lt;/tr&gt;
+        &lt;/tbody&gt;
+    &lt;/table&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea
+                >
+              </div>
+              <div>
+                <span class="text-sm font-bold text-slate-500 mb-2 block"
+                  >المعاينة الحية</span
+                >
+                <iframe
+                  id="preview-frame"
+                  class="playground-preview w-full"
+                  style="min-height: 400px"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PROJECT SECTION -->
+        <section id="project" class="mb-16 fade-in">
+          <h2 class="text-2xl font-bold mb-6 flex items-center gap-3">
+            <i class="fa-solid fa-hammer text-warning"></i
+            ><span>3. المشروع التطبيقي: طلب توظيف</span>
+          </h2>
+          <div
+            class="glass rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-700"
+          >
+            <div
+              class="bg-warning/5 border-r-4 border-warning p-4 rounded-lg mb-6"
+            >
+              <p class="text-sm font-bold text-warning mb-1">🎯 المهمة:</p>
+              <p class="text-sm text-slate-700 dark:text-slate-300">
+                بناء صفحة طلب توظيف تجمع بين نموذج وجدول خبرات.
+              </p>
+            </div>
+            <details
+              class="bg-slate-50 dark:bg-slate-800 rounded-lg overflow-hidden"
+            >
+              <summary
+                class="p-4 cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors font-bold text-sm"
+              >
+                <i class="fa-solid fa-eye ml-2"></i> عرض الحل المقترح
+              </summary>
+              <div class="p-4 border-t border-slate-200 dark:border-slate-700">
+                <pre
+                  class="code-block bg-slate-900 text-slate-300 p-4 rounded-lg text-xs overflow-x-auto"
+                ><code>&lt;form&gt;
+  &lt;label for="name"&gt;الاسم:&lt;/label&gt;
+  &lt;input type="text" id="name" required&gt;
+  &lt;br&gt;&lt;br&gt;
+  &lt;label for="email"&gt;البريد:&lt;/label&gt;
+  &lt;input type="email" id="email" required&gt;
+  &lt;br&gt;&lt;br&gt;
+  &lt;button type="submit"&gt;إرسال&lt;/button&gt;
+&lt;/form&gt;
+
+&lt;h2&gt;الخبرات&lt;/h2&gt;
+&lt;table border="1"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;الشركة&lt;/th&gt;&lt;th&gt;المدة&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;شركة التقنية&lt;/td&gt;&lt;td&gt;سنتين&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <!-- QUIZ SECTION -->
+        <section id="quiz" class="mb-16 fade-in">
+          <h2 class="text-2xl font-bold mb-6 flex items-center gap-3">
+            <i class="fa-solid fa-circle-question text-warning"></i
+            ><span>4. الاختبار القصير</span>
+          </h2>
+          <div
+            class="glass rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-700"
+          >
+            <div id="quiz-container"></div>
+            <div id="quiz-result" class="hidden text-center py-8">
+              <div class="text-6xl mb-4" id="result-emoji">🎉</div>
+              <h3 class="text-2xl font-bold mb-2">
+                نتيجتك:
+                <span id="final-score" class="text-success text-3xl">0</span> /
+                5
+              </h3>
+              <p
+                class="text-slate-600 dark:text-slate-400 mb-6 text-lg"
+                id="result-message"
+              ></p>
+              <button
+                onclick="resetQuiz()"
+                class="px-6 py-3 bg-success text-white rounded-xl font-bold hover:bg-emerald-600 transition-colors"
+              >
+                <i class="fa-solid fa-rotate-right ml-2"></i> إعادة الاختبار
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- SUMMARY & NEXT STEPS -->
+        <section id="summary" class="mb-16 fade-in">
+          <div
+            class="bg-gradient-to-br from-primary/10 to-accent/10 rounded-2xl p-6 md:p-8 border border-primary/20"
+          >
+            <div class="flex items-center gap-4 mb-4">
+              <div
+                class="w-12 h-12 bg-primary/20 rounded-xl flex items-center justify-center"
+              >
+                <i class="fa-solid fa-arrow-left text-primary text-xl"></i>
+              </div>
+              <div>
+                <div class="text-sm font-bold text-primary mb-1">
+                  القسم التالي
+                </div>
+                <h3 class="text-xl font-bold">04. أساسيات CSS</h3>
+              </div>
+            </div>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">
+              الآن بعد أن بنينا الهيكل، حان وقت إضافة التنسيق والألوان باستخدام
+              CSS.
+            </p>
+            <a
+              id="next-section-link"
+              href="04-css-basics.html"
+              class="inline-flex items-center gap-2 px-6 py-3 bg-slate-300 dark:bg-slate-700 text-slate-500 dark:text-slate-400 rounded-xl font-bold cursor-not-allowed pointer-events-none transition-colors"
+            >
+              <i class="fa-solid fa-lock"></i
+              ><span>أكمل القسم أولاً للانتقال</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- COMPLETE BUTTON -->
+        <section class="mb-12 fade-in">
+          <div
+            class="glass rounded-2xl p-8 border border-slate-200 dark:border-slate-700 text-center"
+          >
+            <h3 class="text-2xl font-bold mb-4">
+              🎉 أحسنت! لقد أكملت القسم الثالث
+            </h3>
+            <button
+              id="complete-section"
+              class="px-8 py-4 bg-success text-white rounded-xl font-bold text-lg hover:bg-emerald-600 transition-all shadow-lg shadow-success/30 inline-flex items-center gap-2"
+            >
+              <i class="fa-solid fa-check-circle"></i
+              ><span>تعليم كمكتمل والمتابعة</span>
+            </button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer
+      class="bg-secondary text-slate-300 py-8 px-4 border-t border-slate-800"
+    >
+      <div class="max-w-6xl mx-auto text-center text-sm">
+        <p>
+          أكاديمية أبوعناد &copy; 2026 | القسم 03: النماذج والجداول والقوائم
+        </p>
+        <p class="text-slate-500 mt-2">
+          صُنع بـ <i class="fa-solid fa-heart text-danger"></i> للمتعلمين العرب
+        </p>
+      </div>
+    </footer>
+
+    <!-- SHARED JS FILES -->
+    <script src="../assets/js/app.js"></script>
+    <script src="../assets/js/playground.js"></script>
+    <script src="../assets/js/quiz.js"></script>
+    <script src="../assets/js/progress.js"></script>
+
+    <!-- PAGE-SPECIFIC INITIALIZATION -->
+    <script>
+      document.addEventListener("DOMContentLoaded", async function () {
+        const response = await fetch("../assets/data/questions.json");
+        const allQuestions = await response.json();
+        QuizSystem.init(allQuestions["03-forms-tables-lists"]);
+        ProgressSystem.init("03-forms-tables-lists", "04-css-basics.html");
+      });
+    </script>
+  </body>
+</html>

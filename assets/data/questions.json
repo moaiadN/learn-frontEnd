@@ -1,0 +1,298 @@
+{
+  "01-html-anatomy": [
+    {
+      "q": "ما هو الوسم الذي يُستخدم لتحديد العنوان الرئيسي للصفحة؟",
+      "options": ["&lt;title&gt;", "&lt;h1&gt;", "&lt;header&gt;", "&lt;head&gt;"],
+      "correct": 1,
+      "explanation": "&lt;h1&gt; هو الوسم المستخدم للعنوان الرئيسي المرئي. بينما &lt;title&gt; يظهر في تبويب المتصفح فقط."
+    },
+    {
+      "q": "أين توضع البيانات التي لا يراها الزائر مباشرة (مثل عنوان التبويب)؟",
+      "options": ["داخل &lt;body&gt;", "داخل &lt;head&gt;", "داخل &lt;footer&gt;", "داخل &lt;main&gt;"],
+      "correct": 1,
+      "explanation": "&lt;head&gt; هو 'عقل' الصفحة، يحتوي على بيانات الإعدادات التي لا تظهر مباشرة للزائر."
+    },
+    {
+      "q": "ما هي السمة الضرورية في وسم &lt;img&gt; لضمان إمكانية الوصول؟",
+      "options": ["src", "width", "alt", "title"],
+      "correct": 2,
+      "explanation": "سمة alt توفر وصفاً نصياً للصورة، وهو ضروري لقارئات الشاشة ولحالات فشل تحميل الصورة."
+    },
+    {
+      "q": "ماذا تفعل السمة target=\"_blank\" في وسم &lt;a&gt;؟",
+      "options": ["تغلق الرابط", "تفتح الرابط في نفس التبويب", "تفتح الرابط في تبويب جديد", "تحذف الرابط"],
+      "correct": 2,
+      "explanation": "target=\"_blank\" تفتح الرابط في تبويب (نافذة) جديدة."
+    },
+    {
+      "q": "أي من التالي يعتبر وسم 'ذاتي الإغلاق'؟",
+      "options": ["&lt;p&gt;", "&lt;h1&gt;", "&lt;br&gt;", "&lt;div&gt;"],
+      "correct": 2,
+      "explanation": "الوسوم مثل &lt;br&gt; و &lt;img&gt; و &lt;hr&gt; هي وسوم ذاتية الإغلاق ولا تحتاج إلى وسم إغلاق."
+    }
+  ],
+  
+  "02-semantic-html": [
+    {
+      "q": "ما هو الوسم الأنسب لقائمة التنقل الرئيسية في الموقع؟",
+      "options": ["&lt;div class='menu'&gt;", "&lt;nav&gt;", "&lt;ul&gt;", "&lt;header&gt;"],
+      "correct": 1,
+      "explanation": "&lt;nav&gt; هو الوسم الدلالي المخصص حصراً لروابط التنقل الرئيسية."
+    },
+    {
+      "q": "ما الفرق الأساسي بين &lt;article&gt; و &lt;section&gt;؟",
+      "options": ["لا يوجد فرق", "&lt;article&gt; مستقل بذاته، &lt;section&gt; جزء من شيء أكبر", "&lt;section&gt; أحدث", "&lt;article&gt; للنصوص فقط"],
+      "correct": 1,
+      "explanation": "&lt;article&gt; يمثل محتوى مستقلاً يمكن إعادة استخدامه. &lt;section&gt; يمثل مقطعاً موضوعياً داخل محتوى أكبر."
+    },
+    {
+      "q": "كم مرة يمكن استخدام &lt;main&gt; في الصفحة الواحدة؟",
+      "options": ["مرة واحدة فقط", "مرتين", "أي عدد", "مرة واحدة لكل article"],
+      "correct": 0,
+      "explanation": "&lt;main&gt; يجب أن يكون فريداً في كل صفحة. يمثل المحتوى الرئيسي المميز لهذه الصفحة تحديداً."
+    },
+    {
+      "q": "ما هو الوسم المناسب لوصف صورة توضيحية مع شرحها؟",
+      "options": ["&lt;div&gt; + &lt;p&gt;", "&lt;img&gt; فقط", "&lt;figure&gt; + &lt;figcaption&gt;", "&lt;picture&gt; + &lt;caption&gt;"],
+      "correct": 2,
+      "explanation": "&lt;figure&gt; يربط الصورة بوصفها الدلالي &lt;figcaption&gt;."
+    },
+    {
+      "q": "متى نستخدم &lt;div&gt; بدلاً من وسم دلالي؟",
+      "options": ["دائماً", "عندما نحتاج حاوية لأغراض CSS فقط، ولا يوجد وسم دلالي مناسب", "لا نستخدمه أبداً", "فقط في التذييل"],
+      "correct": 1,
+      "explanation": "&lt;div&gt; وسم عام بلا معنى. نلجأ إليه فقط عندما لا يناسب أي وسم دلالي."
+    }
+  ],
+  
+  "03-forms-tables-lists": [
+    {
+      "q": "هل يجوز استخدام وسم &lt;li&gt; بمفرده خارج أي قائمة؟",
+      "options": ["نعم، دائماً", "لا، يجب أن يكون داخل &lt;ul&gt; أو &lt;ol&gt;", "فقط في HTML5", "نعم، إذا كان داخل &lt;div&gt;"],
+      "correct": 1,
+      "explanation": "&lt;li&gt; يمثل عنصر قائمة، وهو غير صالح هيكلياً إذا لم يكن ابناً مباشراً لقائمة &lt;ul&gt;، &lt;ol&gt;، أو &lt;menu&gt;."
+    },
+    {
+      "q": "ما الغرض الأساسي من وسم &lt;table&gt; في HTML الحديث؟",
+      "options": ["تخطيط الصفحة", "عرض البيانات المجدولة (Tabular Data)", "إنشاء قوائم منسدلة", "تقسيم الصفحة إلى أعمدة"],
+      "correct": 1,
+      "explanation": "الجداول مخصصة حصراً للبيانات المجدولة. استخدامهما للتخطيط ممارسة قديمة تضر بـ SEO."
+    },
+    {
+      "q": "لربط &lt;label&gt; بحقل &lt;input&gt; بشكل صحيح، ماذا يجب أن نفعل؟",
+      "options": ["وضعهما في نفس &lt;div&gt;", "جعل قيمة for في label تطابق id في input", "إعطاؤهما نفس class", "لا حاجة لربطهما"],
+      "correct": 1,
+      "explanation": "تطابق for مع id يسمح لقارئات الشاشة بفهم العلاقة، ويتيح النقر على النص لتنشيط الحقل."
+    },
+    {
+      "q": "ما الذي تفعله السمة colspan=\"2\" في خلية جدول &lt;td&gt;؟",
+      "options": ["تدمج صفين معاً", "تمدد الخلية لتشغل مساحة عمودين", "تغير لون الخلية", "تجعل الخلية قابلة للتعديل"],
+      "correct": 1,
+      "explanation": "colspan (Column Span) تمدد الخلية أفقياً لتشمل عدد الأعمدة المحدد."
+    },
+    {
+      "q": "ما هو السلوك الافتراضي لزر &lt;button&gt; داخل وسم &lt;form&gt;؟",
+      "options": ["إعادة تعيين النموذج (reset)", "إرسال النموذج (submit)", "لا يفعل شيئاً", "فتح نافذة جديدة"],
+      "correct": 1,
+      "explanation": "الزر داخل النموذج يعتبر افتراضياً type=\"submit\"، مما يؤدي لإرسال البيانات."
+    }
+  ],
+  
+  "04-css-basics": [
+    {
+      "q": "ما هي أفضل طريقة لإضافة CSS في المشاريع الحقيقية؟",
+      "options": ["Inline (داخل وسم style)", "Internal (داخل وسم &lt;style&gt;)", "External (ملف .css منفصل)", "لا فرق بين الطرق"],
+      "correct": 2,
+      "explanation": "الملف الخارجي يفصل البنية عن التنسيق، ويجعل الكود قابلاً لإعادة الاستخدام والصيانة."
+    },
+    {
+      "q": "أي محدد له أولوية (Specificity) أعلى؟",
+      "options": ["p (element)", ".highlight (class)", "#main (id)", "كلهم بنفس الأولوية"],
+      "correct": 2,
+      "explanation": "الأولوية من الأعلى للأدنى: id &gt; class &gt; element."
+    },
+    {
+      "q": "ما الذي تفعله box-sizing: border-box؟",
+      "options": ["تزيل كل الحدود", "تجعل width يشمل padding و border", "تضيف هامشاً خارجياً", "تغير لون الخلفية"],
+      "correct": 1,
+      "explanation": "border-box تجعل العرض المحدد في width يشمل padding و border معاً."
+    },
+    {
+      "q": "ما الفرق بين padding و margin؟",
+      "options": ["لا فرق", "padding داخلي (داخل الحدود)، margin خارجي (خارج الحدود)", "margin داخلي، padding خارجي", "padding للصور فقط"],
+      "correct": 1,
+      "explanation": "padding هي المسافة بين المحتوى والحدود (داخل الصندوق)، بينما margin هي المسافة بين العنصر وجيرانه (خارج الصندوق)."
+    },
+    {
+      "q": "أي صيغة لونية تسمح بالشفافية (Transparency)؟",
+      "options": ["HEX (#ff0000)", "Named (red)", "RGBA (rgba(255,0,0,0.5))", "كل الصيغ تسمح بالشفافية"],
+      "correct": 2,
+      "explanation": "RGBA تحتوي على قناة Alpha (الرابعة) التي تتحكم في الشفافية من 0 إلى 1."
+    }
+  ],
+  
+  "05-flexbox": [
+    {
+      "q": "ما الخاصية التي تفعل Flexbox على الأب؟",
+      "options": ["flex: 1", "display: flex", "position: flex", "layout: flexbox"],
+      "correct": 1,
+      "explanation": "display: flex هي المفتاح الأساسي الذي يحوّل العنصر إلى حاوية مرنة."
+    },
+    {
+      "q": "ماذا تفعل justify-content: space-between؟",
+      "options": ["توزع في المنتصف", "تضع أول عنصر في البداية وآخر في النهاية", "تجعل العناصر بنفس الحجم", "تزيل المسافات"],
+      "correct": 1,
+      "explanation": "توزع المسافات بالتساوي بين العناصر."
+    },
+    {
+      "q": "ما الفرق بين row و column؟",
+      "options": ["لا فرق", "row أفقي، column عمودي", "row للأرقام", "column أحدث"],
+      "correct": 1,
+      "explanation": "row يرتب الأبناء أفقياً، column يرتبهم عمودياً."
+    },
+    {
+      "q": "ماذا تفعل flex-grow: 1؟",
+      "options": ["تكبر الخط", "تسمح للعنصر بالتمدد لملء المساحة", "تضيف هامشاً", "تخفي العنصر"],
+      "correct": 1,
+      "explanation": "تمدد العنصر ليأخذ نصيبه من المساحة الفارغة."
+    },
+    {
+      "q": "كيف توسّط عنصراً أفقياً وعمودياً؟",
+      "options": ["margin: auto", "text-align: center", "display: flex + justify-content: center + align-items: center", "position: center"],
+      "correct": 2,
+      "explanation": "هذا هو المزيج الصحيح للتوسيط الكامل."
+    }
+  ],
+  
+  "06-grid": [
+    {
+      "q": "ما الفرق الرئيسي بين Flexbox و CSS Grid؟",
+      "options": ["لا فرق", "Flexbox أحادي البعد، Grid ثنائي الأبعاد", "Grid أقدم", "Flexbox للجداول فقط"],
+      "correct": 1,
+      "explanation": "Flexbox يتعامل مع بعد واحد (صف أو عمود)، بينما Grid يتحكم في الصفوف والأعمدة معاً."
+    },
+    {
+      "q": "ماذا تعني وحدة fr في CSS Grid؟",
+      "options": ["بكسل ثابت", "نسبة مئوية", "كسر من المساحة المتاحة", "حجم الخط"],
+      "correct": 2,
+      "explanation": "fr تعني 'fraction' أو كسر، وتوزع المساحة المتاحة نسبياً بين الأعمدة أو الصفوف."
+    },
+    {
+      "q": "كيف تجعل عنصراً يمتد ليشغل عمودين؟",
+      "options": ["grid-column: span 2", "width: 200%", "flex-grow: 2", "colspan: 2"],
+      "correct": 0,
+      "explanation": "grid-column: span 2 تخبر العنصر أن يمتد ليغطي مساحة عمودين في الشبكة."
+    },
+    {
+      "q": "ما فائدة دالة repeat()؟",
+      "options": ["تكرر العنصر في HTML", "تختصر كتابة الأعمدة أو الصفوف المتكررة", "تكرر الخلفية", "لا فائدة لها"],
+      "correct": 1,
+      "explanation": "repeat(3, 1fr) هي اختصار لكتابة 1fr 1fr 1fr، مما يجعل الكود أنظف."
+    },
+    {
+      "q": "أي خاصية تضيف مسافة بين خلايا الشبكة؟",
+      "options": ["margin", "padding", "gap", "space-between"],
+      "correct": 2,
+      "explanation": "gap هي الخاصية المخصصة لإضافة مسافات بين صفوف وأعمدة Grid (و Flexbox أيضاً)."
+    }
+  ],
+  
+  "07-positioning": [
+    {
+      "q": "ما هي القيمة الافتراضية لخاصية position؟",
+      "options": ["relative", "absolute", "static", "fixed"],
+      "correct": 2,
+      "explanation": "كل عنصر في الصفحة يكون position: static افتراضياً، ويتدفق بشكل طبيعي."
+    },
+    {
+      "q": "لماذا نضع position: relative على الأب عند استخدام position: absolute؟",
+      "options": ["للتجميل", "ليصبح الأب نقطة مرجعية", "لا فائدة", "لإزالة الأب من التدفق"],
+      "correct": 1,
+      "explanation": "بدون relative على الأب، سيتموضع الابن بالنسبة لـ &lt;html&gt;."
+    },
+    {
+      "q": "ما الفرق بين absolute و fixed؟",
+      "options": ["لا فرق", "absolute بالنسبة للأب، fixed بالنسبة للنافذة", "fixed أقدم", "absolute للجوال فقط"],
+      "correct": 1,
+      "explanation": "absolute بالنسبة لأقرب أب بـ position غير static. fixed بالنسبة للنافذة."
+    },
+    {
+      "q": "متى تعمل z-index؟",
+      "options": ["دائماً", "مع static فقط", "مع position غير static", "مع width فقط"],
+      "correct": 2,
+      "explanation": "z-index تعمل فقط مع position: relative, absolute, fixed, أو sticky."
+    },
+    {
+      "q": "أي position يُستخدم لشريط تنقل ثابت عند التمرير؟",
+      "options": ["static", "relative", "absolute", "fixed"],
+      "correct": 3,
+      "explanation": "fixed يثبت العنصر بالنسبة للنافذة."
+    }
+  ],
+  
+  "08-responsive-basics": [
+    {
+      "q": "ما هو وسم HTML الضروري لتفعيل التصميم المتجاوب؟",
+      "options": ["&lt;meta charset&gt;", "&lt;meta viewport&gt;", "&lt;meta description&gt;", "&lt;meta keywords&gt;"],
+      "correct": 1,
+      "explanation": "&lt;meta viewport&gt; يخبر المتصفح بضبط عرض الصفحة حسب الجهاز."
+    },
+    {
+      "q": "ما هي منهجية Mobile-First؟",
+      "options": ["تصميم للموبايل أولاً ثم إضافة تعديلات للشاشات الأكبر", "تصميم للديسكتوب أولاً", "تصميم للموبايل فقط", "استخدام HTML فقط"],
+      "correct": 0,
+      "explanation": "Mobile-First تبدأ بـ CSS الأساسي للموبايل، ثم تستخدم min-width لإضافة تعديلات للشاشات الأكبر."
+    },
+    {
+      "q": "أي Media Query تستهدف الشاشات الأكبر من 768px؟",
+      "options": ["@media (max-width: 768px)", "@media (min-width: 768px)", "@media (width: 768px)", "@media (screen: 768px)"],
+      "correct": 1,
+      "explanation": "min-width: 768px يعني 'عند عرض 768px أو أكثر'."
+    },
+    {
+      "q": "ما هي الوحدة الأفضل للأحجام في التصميم المتجاوب؟",
+      "options": ["px (بكسل ثابت)", "rem (نسبي)", "cm (سنتيمتر)", "in (بوصة)"],
+      "correct": 1,
+      "explanation": "rem نسبية لحجم خط الجذر، فتتكيف مع إعدادات المستخدم."
+    },
+    {
+      "q": "كيف تجعل الصور متجاوبة؟",
+      "options": ["width: 100%", "max-width: 100% + height: auto", "size: responsive", "img-responsive: true"],
+      "correct": 1,
+      "explanation": "max-width: 100% تمنع الصورة من تجاوز عرض الأب، وheight: auto تحافظ على نسبة الأبعاد."
+    }
+  ],
+  
+  "09-css-variables-intro": [
+    {
+      "q": "كيف تُعرَّف متغيرات CSS؟",
+      "options": ["$variable: value", "--variable: value", "@variable: value", "var variable = value"],
+      "correct": 1,
+      "explanation": "متغيرات CSS تُعرَّف ببادئة -- متبوعة بالاسم، مثل: --primary-color: #6366f1;"
+    },
+    {
+      "q": "كيف تستخدم متغير CSS في خاصية؟",
+      "options": ["use(--color)", "$color", "var(--color)", "@color"],
+      "correct": 2,
+      "explanation": "تُستخدم المتغيرات عبر دالة var()، مثل: color: var(--primary-color);"
+    },
+    {
+      "q": "أين يُفضَّل تعريف المتغيرات لتكون متاحة لكل العناصر؟",
+      "options": ["داخل كل عنصر", "داخل body", "داخل :root", "داخل head"],
+      "correct": 2,
+      "explanation": ":root يمثل عنصر &lt;html&gt;، والمتغيرات المُعرَّفة فيه تكون متاحة لكل عناصر الصفحة."
+    },
+    {
+      "q": "ما فائدة القيم الاحتياطية في var(--color, red)؟",
+      "options": ["لا فائدة", "تُستخدم إذا لم يكن المتغير معرَّفاً", "للألوان فقط", "في JavaScript"],
+      "correct": 1,
+      "explanation": "القيمة الاحتياطية تُستخدم في حال لم يكن المتغير معرَّفاً."
+    },
+    {
+      "q": "كيف تغيّر قيمة متغير CSS من JavaScript؟",
+      "options": ["document.setVariable()", "document.documentElement.style.setProperty('--name', 'value')", "CSS.change()", "غير ممكن"],
+      "correct": 1,
+      "explanation": "يمكن تغيير المتغيرات ديناميكياً عبر setProperty() على style.documentElement."
+    }
+  ]
+}

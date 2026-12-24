@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="أكاديمية ويب كرافت - مرجع تعليمي موسوعي شامل لتعلم HTML و CSS باللغة العربية"
+    />
+    <title>أكاديمية ويب كرافت | رحلتك لاحتراف HTML و CSS تبدأ هنا</title>
+
+    <!-- Tailwind + Config -->
+    <script src="../assets/js/tailwind/tailwindcss_3.4.17.js"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+
+    <!-- Shared CSS -->
+    <link rel="stylesheet" href="assets/css/main.css" />
+
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="../assets/css/fonts.css" />
+    <link rel="stylesheet" href="../assets/css/font-awesome/all.min.css" />
+  </head>
+  <body
+    class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100 transition-colors duration-300"
+  >
+    <!-- NAVBAR -->
+    <nav class="fixed w-full z-50 glass shadow-sm transition-all duration-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+          <a href="index.html" class="flex items-center gap-3 group">
+            <div
+              class="w-10 h-10 bg-gradient-to-br from-primary to-purple rounded-lg flex items-center justify-center text-white text-xl shadow-lg shadow-primary/30 group-hover:scale-110 transition-transform"
+            >
+              <i class="fa-solid fa-layer-group"></i>
+            </div>
+            <div>
+              <span class="font-bold text-xl tracking-tight block leading-none"
+                >ويب كرافت</span
+              >
+              <span class="text-xs text-slate-500 dark:text-slate-400"
+                >أكاديمية الويب الشاملة</span
+              >
+            </div>
+          </a>
+
+          <div class="hidden lg:flex items-center gap-6 text-sm font-medium">
+            <a href="#path" class="hover:text-primary transition-colors"
+              >مسار التعلم</a
+            >
+            <a href="#why" class="hover:text-primary transition-colors"
+              >لماذا نحن؟</a
+            >
+            <a href="#outcomes" class="hover:text-primary transition-colors"
+              >ماذا ستتعلم؟</a
+            >
+            <a href="#faq" class="hover:text-primary transition-colors"
+              >أسئلة شائعة</a
+            >
+          </div>
+
+          <div class="flex items-center gap-3">
+            <div
+              class="hidden sm:flex items-center gap-2 bg-slate-100 dark:bg-slate-800 px-3 py-1.5 rounded-full border border-slate-200 dark:border-slate-700"
+            >
+              <i class="fa-solid fa-trophy text-warning text-xs"></i>
+              <span class="text-xs font-bold"
+                ><span id="nav-progress">0</span>%</span
+              >
+            </div>
+            <button
+              id="theme-toggle"
+              class="p-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors"
+              aria-label="تبديل الوضع الليلي"
+            >
+              <i class="fa-solid fa-moon dark:hidden"></i>
+              <i class="fa-solid fa-sun hidden dark:block text-yellow-400"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="pt-32 pb-20 px-4 relative overflow-hidden">
+      <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+        <div
+          class="absolute top-20 right-10 w-96 h-96 bg-primary/10 rounded-full blur-3xl animate-pulse"
+        ></div>
+        <div
+          class="absolute bottom-10 left-10 w-80 h-80 bg-purple/10 rounded-full blur-3xl animate-pulse"
+        ></div>
+      </div>
+
+      <div class="max-w-5xl mx-auto text-center fade-in">
+        <span
+          class="inline-flex items-center gap-2 py-2 px-4 rounded-full bg-primary/10 text-primary text-sm font-bold mb-6 border border-primary/20 shadow-sm"
+        >
+          <i class="fa-solid fa-graduation-cap"></i>
+          <span>منهج عملي في هندسة الويب</span>
+        </span>
+
+        <h1
+          class="text-4xl md:text-6xl lg:text-7xl font-black mb-6 leading-tight"
+        >
+          <span class="block text-secondary dark:text-white">من الصفر </span>
+          <span class="block gradient-text mt-2">إلى Front-End Developer</span>
+        </h1>
+
+        <p
+          class="text-lg md:text-xl text-slate-600 dark:text-slate-300 mb-10 max-w-3xl mx-auto leading-relaxed"
+        >
+          مرجع تعليمي موسوعي يأخذك في رحلة منظمة عبر
+          <strong class="text-primary">9 أقسام رئيسية</strong>، تغطي
+          <strong class="text-primary">50+ وسماً وخاصية</strong>، مع
+          <strong class="text-primary">مشاريع تطبيقية</strong> و<strong
+            class="text-primary"
+            >تحديات برمجية</strong
+          >
+          في كل مرحلة.
+        </p>
+
+        <div
+          class="flex flex-col sm:flex-row gap-4 justify-center items-center"
+        >
+          <a
+            href="#path"
+            class="px-8 py-4 bg-gradient-to-r from-primary to-purple hover:from-sky-600 hover:to-purple-700 text-white rounded-xl font-bold transition-all shadow-xl shadow-primary/30 flex items-center gap-2 text-lg w-full sm:w-auto justify-center"
+          >
+            <i class="fa-solid fa-rocket"></i>
+            <span>ابدأ رحلة التعلم</span>
+          </a>
+          <a
+            href="#why"
+            class="px-8 py-4 glass hover:bg-slate-100 dark:hover:bg-slate-800 rounded-xl font-bold transition-all flex items-center gap-2 text-lg w-full sm:w-auto justify-center border border-slate-200 dark:border-slate-700"
+          >
+            <i class="fa-solid fa-circle-info"></i>
+            <span>تعرف على المنهج</span>
+          </a>
+        </div>
+
+        <div
+          class="flex flex-wrap justify-center gap-6 mt-12 text-sm text-slate-500 dark:text-slate-400"
+        >
+          <div class="flex items-center gap-2">
+            <i class="fa-solid fa-check-circle text-success"></i
+            ><span>مجاني بالكامل</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <i class="fa-solid fa-check-circle text-success"></i
+            ><span>بدون تسجيل</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <i class="fa-solid fa-check-circle text-success"></i
+            ><span>تتبع تقدمك</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <i class="fa-solid fa-check-circle text-success"></i
+            ><span>مشاريع حقيقية</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section
+      class="py-12 px-4 bg-white dark:bg-slate-800/30 border-y border-slate-200 dark:border-slate-800"
+    >
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 fade-in">
+          <div class="text-center">
+            <div class="text-4xl md:text-5xl font-black text-primary mb-2">
+              9
+            </div>
+            <div class="text-sm text-slate-600 dark:text-slate-400">
+              أقسام رئيسية
+            </div>
+          </div>
+          <div class="text-center">
+            <div class="text-4xl md:text-5xl font-black text-purple mb-2">
+              50+
+            </div>
+            <div class="text-sm text-slate-600 dark:text-slate-400">
+              وسم وخاصية
+            </div>
+          </div>
+          <div class="text-center">
+            <div class="text-4xl md:text-5xl font-black text-success mb-2">
+              9
+            </div>
+            <div class="text-sm text-slate-600 dark:text-slate-400">
+              مشاريع تطبيقية
+            </div>
+          </div>
+          <div class="text-center">
+            <div class="text-4xl md:text-5xl font-black text-warning mb-2">
+              45+
+            </div>
+            <div class="text-sm text-slate-600 dark:text-slate-400">
+              سؤال وتحدي
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OVERALL PROGRESS -->
+    <section class="py-12 px-4">
+      <div class="max-w-4xl mx-auto fade-in">
+        <div
+          class="glass rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-700 shadow-lg"
+        >
+          <div class="flex flex-col md:flex-row items-center gap-6">
+            <div class="relative">
+              <svg class="w-32 h-32">
+                <circle
+                  cx="64"
+                  cy="64"
+                  r="56"
+                  stroke="currentColor"
+                  stroke-width="8"
+                  fill="none"
+                  class="text-slate-200 dark:text-slate-700"
+                />
+                <circle
+                  id="progress-ring"
+                  cx="64"
+                  cy="64"
+                  r="56"
+                  stroke="url(#gradient)"
+                  stroke-width="8"
+                  fill="none"
+                  stroke-dasharray="351.86"
+                  stroke-dashoffset="351.86"
+                  stroke-linecap="round"
+                  class="progress-ring-circle"
+                />
+                <defs>
+                  <linearGradient
+                    id="gradient"
+                    x1="0%"
+                    y1="0%"
+                    x2="100%"
+                    y2="100%"
+                  >
+                    <stop offset="0%" stop-color="#0284c7" />
+                    <stop offset="100%" stop-color="#8b5cf6" />
+                  </linearGradient>
+                </defs>
+              </svg>
+              <div
+                class="absolute inset-0 flex flex-col items-center justify-center"
+              >
+                <span
+                  id="progress-percent"
+                  class="text-3xl font-black text-primary"
+                  >0%</span
+                >
+                <span class="text-xs text-slate-500">مكتمل</span>
+              </div>
+            </div>
+            <div class="flex-1 text-center md:text-right">
+              <h3 class="text-2xl font-bold mb-2">تقدمك في الرحلة</h3>
+              <p class="text-slate-600 dark:text-slate-400 mb-4">
+                أكملت
+                <span id="completed-count" class="font-bold text-primary"
+                  >0</span
+                >
+                من <span class="font-bold">9</span> أقسام
+              </p>
+              <div class="flex flex-wrap gap-2 justify-center md:justify-start">
+                <button
+                  id="reset-progress"
+                  class="text-xs px-3 py-1.5 bg-slate-200 dark:bg-slate-700 hover:bg-danger hover:text-white rounded-lg transition-colors"
+                >
+                  <i class="fa-solid fa-rotate-right ml-1"></i> إعادة تعيين
+                </button>
+
+                <!-- عرض تجريبي -->
+                <!-- <button
+                  id="demo-complete"
+                  class="text-xs px-3 py-1.5 bg-primary/10 text-primary hover:bg-primary hover:text-white rounded-lg transition-colors"
+                >
+                  <i class="fa-solid fa-eye ml-1"></i> عرض تجريبي
+                </button> -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEARNING PATH -->
+    <section
+      id="path"
+      class="py-20 px-4 bg-slate-100 dark:bg-slate-800/30 border-y border-slate-200 dark:border-slate-800"
+    >
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16 fade-in">
+          <span class="text-primary font-bold tracking-wider uppercase text-sm"
+            >الخريطة التعليمية</span
+          >
+          <h2 class="text-3xl md:text-5xl font-black mt-2 mb-4">
+            مسار التعلم التفاعلي
+          </h2>
+          <p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
+            تسع محطات مترابطة تأخذك من فهم أول سطر كود إلى بناء مواقع احترافية
+            كاملة.
+          </p>
+        </div>
+        <div
+          id="modules-grid"
+          class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 fade-in"
+        ></div>
+
+        <!-- Advanced Teaser -->
+        <div class="mt-12 fade-in">
+          <div
+            class="glass rounded-2xl p-8 border-2 border-dashed border-purple/30 text-center"
+          >
+            <div class="inline-block p-4 rounded-full bg-purple/10 mb-4">
+              <i class="fa-solid fa-rocket text-3xl text-purple"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-2">المرحلة المتقدمة</h3>
+            <p class="text-slate-600 dark:text-slate-400 mb-4 max-w-xl mx-auto">
+              بعد إتقان الأساسيات، انتقل إلى عالم الاحتراف: Animations، Advanced
+              Responsive، CSS Architecture، والمزيد.
+            </p>
+
+            <!-- ✅ الزر الجديد مع id للتحكم فيه برمجياً ✅ -->
+            <button
+              id="advanced-phase-btn"
+              disabled
+              class="px-6 py-3 bg-slate-300 dark:bg-slate-700 text-slate-500 dark:text-slate-400 rounded-xl font-bold cursor-not-allowed inline-flex items-center gap-2 transition-all duration-300"
+            >
+              <i class="fa-solid fa-lock"></i>
+              <span>أكمل المرحلة الأساسية أولاً</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY THIS METHOD -->
+    <section id="why" class="py-20 px-4">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16 fade-in">
+          <span class="text-primary font-bold tracking-wider uppercase text-sm"
+            >منهجنا الفريد</span
+          >
+          <h2 class="text-3xl md:text-5xl font-black mt-2 mb-4">
+            لماذا ويب كرافت؟
+          </h2>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 fade-in">
+          <div
+            class="glass rounded-2xl p-6 border border-slate-200 dark:border-slate-700 hover:shadow-xl transition-all"
+          >
+            <div
+              class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-4"
+            >
+              <i class="fa-solid fa-puzzle-piece text-2xl text-primary"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">فهم "لماذا" وليس فقط "كيف"</h3>
+            <p
+              class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed"
+            >
+              نشرح لك لماذا تعمل الأوامر معاً، ولماذا تفشل إذا انفصلت.
+            </p>
+          </div>
+          <div
+            class="glass rounded-2xl p-6 border border-slate-200 dark:border-slate-700 hover:shadow-xl transition-all"
+          >
+            <div
+              class="w-14 h-14 bg-purple/10 rounded-xl flex items-center justify-center mb-4"
+            >
+              <i class="fa-solid fa-diagram-project text-2xl text-purple"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">مجموعات الأوامر المترابطة</h3>
+            <p
+              class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed"
+            >
+              نعلمك أن CSS ليس خصائص منفصلة، بل "فرق" تعمل معاً.
+            </p>
+          </div>
+          <div
+            class="glass rounded-2xl p-6 border border-slate-200 dark:border-slate-700 hover:shadow-xl transition-all"
+          >
+            <div
+              class="w-14 h-14 bg-success/10 rounded-xl flex items-center justify-center mb-4"
+            >
+              <i class="fa-solid fa-hammer text-2xl text-success"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">مشاريع تطبيقية حقيقية</h3>
+            <p
+              class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed"
+            >
+              في نهاية كل قسم، تطبق ما تعلمته في مشروع حقيقي.
+            </p>
+          </div>
+          <div
+            class="glass rounded-2xl p-6 border border-slate-200 dark:border-slate-700 hover:shadow-xl transition-all"
+          >
+            <div
+              class="w-14 h-14 bg-warning/10 rounded-xl flex items-center justify-center mb-4"
+            >
+              <i class="fa-solid fa-chart-line text-2xl text-warning"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">تتبع تقدمك</h3>
+            <p
+              class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed"
+            >
+              نظام ذكي يحفظ إنجازاتك محلياً.
+            </p>
+          </div>
+          <div
+            class="glass rounded-2xl p-6 border border-slate-200 dark:border-slate-700 hover:shadow-xl transition-all"
+          >
+            <div
+              class="w-14 h-14 bg-accent/10 rounded-xl flex items-center justify-center mb-4"
+            >
+              <i class="fa-solid fa-eye text-2xl text-accent"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">أمثلة بصرية تفاعلية</h3>
+            <p
+              class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed"
+            >
+              معمل تفاعلي في كل درس.
+            </p>
+          </div>
+          <div
+            class="glass rounded-2xl p-6 border border-slate-200 dark:border-slate-700 hover:shadow-xl transition-all"
+          >
+            <div
+              class="w-14 h-14 bg-danger/10 rounded-xl flex items-center justify-center mb-4"
+            >
+              <i class="fa-solid fa-bullseye text-2xl text-danger"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">تركيز على الأكثر استخداماً</h3>
+            <p
+              class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed"
+            >
+              نغطي الـ 50 الأكثر استخداماً في سوق العمل.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUTCOMES -->
+    <section
+      id="outcomes"
+      class="py-20 px-4 bg-white dark:bg-slate-800/30 border-y border-slate-200 dark:border-slate-800"
+    >
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16 fade-in">
+          <span class="text-primary font-bold tracking-wider uppercase text-sm"
+            >المخرجات التعليمية</span
+          >
+          <h2 class="text-3xl md:text-5xl font-black mt-2 mb-4">
+            ماذا ستتعلم بالضبط؟
+          </h2>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6 fade-in">
+          <div class="space-y-4">
+            <div class="flex gap-4 items-start">
+              <div
+                class="w-10 h-10 bg-success/10 rounded-lg flex items-center justify-center flex-shrink-0"
+              >
+                <i class="fa-solid fa-check text-success"></i>
+              </div>
+              <div>
+                <h4 class="font-bold mb-1">قراءة أي كود وفهمه</h4>
+                <p class="text-sm text-slate-600 dark:text-slate-400">
+                  ستستطيع فتح أي موقع وتحليل بنيته بثقة.
+                </p>
+              </div>
+            </div>
+            <div class="flex gap-4 items-start">
+              <div
+                class="w-10 h-10 bg-success/10 rounded-lg flex items-center justify-center flex-shrink-0"
+              >
+                <i class="fa-solid fa-check text-success"></i>
+              </div>
+              <div>
+                <h4 class="font-bold mb-1">بناء صفحات كاملة من الصفر</h4>
+                <p class="text-sm text-slate-600 dark:text-slate-400">
+                  من صفحة بسيطة إلى موقع متعدد الصفحات.
+                </p>
+              </div>
+            </div>
+            <div class="flex gap-4 items-start">
+              <div
+                class="w-10 h-10 bg-success/10 rounded-lg flex items-center justify-center flex-shrink-0"
+              >
+                <i class="fa-solid fa-check text-success"></i>
+              </div>
+              <div>
+                <h4 class="font-bold mb-1">تصميم متجاوب (Responsive)</h4>
+                <p class="text-sm text-slate-600 dark:text-slate-400">
+                  مواقع تعمل على كل الشاشات.
+                </p>
+              </div>
+            </div>
+            <div class="flex gap-4 items-start">
+              <div
+                class="w-10 h-10 bg-success/10 rounded-lg flex items-center justify-center flex-shrink-0"
+              >
+                <i class="fa-solid fa-check text-success"></i>
+              </div>
+              <div>
+                <h4 class="font-bold mb-1">إتقان Flexbox و Grid</h4>
+                <p class="text-sm text-slate-600 dark:text-slate-400">
+                  أقوى نظامين للتخطيط في CSS.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="space-y-4">
+            <div class="flex gap-4 items-start">
+              <div
+                class="w-10 h-10 bg-success/10 rounded-lg flex items-center justify-center flex-shrink-0"
+              >
+                <i class="fa-solid fa-check text-success"></i>
+              </div>
+              <div>
+                <h4 class="font-bold mb-1">HTML5 دلالي صحيح</h4>
+                <p class="text-sm text-slate-600 dark:text-slate-400">
+                  كتابة كود نظيف يفهمه Google.
+                </p>
+              </div>
+            </div>
+            <div class="flex gap-4 items-start">
+              <div
+                class="w-10 h-10 bg-success/10 rounded-lg flex items-center justify-center flex-shrink-0"
+              >
+                <i class="fa-solid fa-check text-success"></i>
+              </div>
+              <div>
+                <h4 class="font-bold mb-1">نماذج وجداول احترافية</h4>
+                <p class="text-sm text-slate-600 dark:text-slate-400">
+                  بناء نماذج تفاعلية وجداول معقدة.
+                </p>
+              </div>
+            </div>
+            <div class="flex gap-4 items-start">
+              <div
+                class="w-10 h-10 bg-success/10 rounded-lg flex items-center justify-center flex-shrink-0"
+              >
+                <i class="fa-solid fa-check text-success"></i>
+              </div>
+              <div>
+                <h4 class="font-bold mb-1">معرض أعمال جاهز</h4>
+                <p class="text-sm text-slate-600 dark:text-slate-400">
+                  9 مشاريع تطبيقية تضيفها لسيرتك.
+                </p>
+              </div>
+            </div>
+            <div class="flex gap-4 items-start">
+              <div
+                class="w-10 h-10 bg-success/10 rounded-lg flex items-center justify-center flex-shrink-0"
+              >
+                <i class="fa-solid fa-check text-success"></i>
+              </div>
+              <div>
+                <h4 class="font-bold mb-1">أساس متين لـ JavaScript</h4>
+                <p class="text-sm text-slate-600 dark:text-slate-400">
+                  ستكون جاهزاً للانتقال لـ JS بسلاسة.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-20 px-4">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-16 fade-in">
+          <span class="text-primary font-bold tracking-wider uppercase text-sm"
+            >أسئلة شائعة</span
+          >
+          <h2 class="text-3xl md:text-5xl font-black mt-2 mb-4">
+            كل ما تريد معرفته
+          </h2>
+        </div>
+        <div class="space-y-4 fade-in">
+          <details
+            class="glass rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden group"
+          >
+            <summary
+              class="p-5 flex justify-between items-center cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors"
+            >
+              <span class="font-bold">هل أحتاج خبرة سابقة في البرمجة؟</span>
+              <i
+                class="fa-solid fa-chevron-down transition-transform group-open:rotate-180 text-primary"
+              ></i>
+            </summary>
+            <div
+              class="p-5 pt-0 text-slate-600 dark:text-slate-300 leading-relaxed"
+            >
+              لا، المنهج مصمم للمبتدئ المطلق. نبدأ من الصفر.
+            </div>
+          </details>
+          <details
+            class="glass rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden group"
+          >
+            <summary
+              class="p-5 flex justify-between items-center cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors"
+            >
+              <span class="font-bold">كم من الوقت سيستغرق إكمال المنهج؟</span>
+              <i
+                class="fa-solid fa-chevron-down transition-transform group-open:rotate-180 text-primary"
+              ></i>
+            </summary>
+            <div
+              class="p-5 pt-0 text-slate-600 dark:text-slate-300 leading-relaxed"
+            >
+              بمعدل ساعة يومياً، يمكنك إتمام الأساسيات في 4-6 أسابيع.
+            </div>
+          </details>
+          <details
+            class="glass rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden group"
+          >
+            <summary
+              class="p-5 flex justify-between items-center cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors"
+            >
+              <span class="font-bold">هل الموقع مجاني بالكامل؟</span>
+              <i
+                class="fa-solid fa-chevron-down transition-transform group-open:rotate-180 text-primary"
+              ></i>
+            </summary>
+            <div
+              class="p-5 pt-0 text-slate-600 dark:text-slate-300 leading-relaxed"
+            >
+              نعم، 100% مجاني. لا تسجيل، لا اشتراكات.
+            </div>
+          </details>
+          <details
+            class="glass rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden group"
+          >
+            <summary
+              class="p-5 flex justify-between items-center cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors"
+            >
+              <span class="font-bold">ماذا بعد إتمام الأساسيات؟</span>
+              <i
+                class="fa-solid fa-chevron-down transition-transform group-open:rotate-180 text-primary"
+              ></i>
+            </summary>
+            <div
+              class="p-5 pt-0 text-slate-600 dark:text-slate-300 leading-relaxed"
+            >
+              تنتقل إلى المرحلة المتقدمة (قريباً).
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section
+      class="py-20 px-4 bg-gradient-to-br from-primary via-sky-600 to-purple text-white"
+    >
+      <div class="max-w-4xl mx-auto text-center fade-in">
+        <h2 class="text-3xl md:text-5xl font-black mb-6">جاهز لبدء رحلتك؟</h2>
+        <p class="text-lg md:text-xl mb-8 opacity-90 max-w-2xl mx-auto">
+          آلاف المطورين بدأوا من هنا. الآن دورك لتكتب أول سطر كود.
+        </p>
+        <a
+          href="#path"
+          class="inline-flex items-center gap-2 px-8 py-4 bg-white text-primary rounded-xl font-bold text-lg hover:bg-slate-100 transition-all shadow-2xl"
+        >
+          <i class="fa-solid fa-play"></i>
+          <span>ابدأ القسم الأول الآن</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer
+      class="bg-secondary text-slate-300 py-12 px-4 border-t border-slate-800"
+    >
+      <div class="max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-4 gap-8 mb-8">
+          <div class="md:col-span-2">
+            <div class="flex items-center gap-3 mb-4">
+              <div
+                class="w-10 h-10 bg-gradient-to-br from-primary to-purple rounded-lg flex items-center justify-center text-white"
+              >
+                <i class="fa-solid fa-layer-group"></i>
+              </div>
+              <div>
+                <span class="font-bold text-xl text-white block">ويب كرافت</span
+                ><span class="text-xs text-slate-400"
+                  >أكاديمية الويب الشاملة</span
+                >
+              </div>
+            </div>
+            <p class="text-sm text-slate-400 leading-relaxed max-w-md">
+              مرجع تعليمي موسوعي لتعلم HTML و CSS باللغة العربية.
+            </p>
+          </div>
+          <div>
+            <h4 class="font-bold text-white mb-4">روابط سريعة</h4>
+            <ul class="space-y-2 text-sm">
+              <li>
+                <a href="#path" class="hover:text-primary transition-colors"
+                  >مسار التعلم</a
+                >
+              </li>
+              <li>
+                <a href="#why" class="hover:text-primary transition-colors"
+                  >لماذا نحن؟</a
+                >
+              </li>
+              <li>
+                <a href="#outcomes" class="hover:text-primary transition-colors"
+                  >المخرجات</a
+                >
+              </li>
+              <li>
+                <a href="#faq" class="hover:text-primary transition-colors"
+                  >أسئلة شائعة</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-white mb-4">مصادر خارجية</h4>
+            <ul class="space-y-2 text-sm">
+              <li>
+                <a
+                  href="https://developer.mozilla.org"
+                  target="_blank"
+                  rel="noopener"
+                  class="hover:text-primary transition-colors"
+                  >MDN Web Docs</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://css-tricks.com"
+                  target="_blank"
+                  rel="noopener"
+                  class="hover:text-primary transition-colors"
+                  >CSS-Tricks</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://codepen.io"
+                  target="_blank"
+                  rel="noopener"
+                  class="hover:text-primary transition-colors"
+                  >CodePen</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500"
+        >
+          <div>أكاديمية أبوعناد &copy; 2026 | جميع الحقوق محفوظة</div>
+          <div>
+            صُنع بـ <i class="fa-solid fa-heart text-danger"></i> للمتعلمين
+            العرب
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Shared JS Files -->
+    <script src="assets/js/app.js"></script>
+
+    <!-- Page-Specific Logic -->
+    <script>
+      // Modules Data
+      const modules = [
+        {
+          id: "01-html-anatomy",
+          number: "01",
+          title: "تشريح الصفحة",
+          subtitle: "HTML Anatomy",
+          icon: "fa-code",
+          color: "primary",
+          description: "الهيكل العظمي لأي صفحة ويب: DOCTYPE, html, head, body.",
+          lessons: 8,
+          project: "صفحة تعريفية",
+          link: "modules/01-html-anatomy.html",
+        },
+        {
+          id: "02-semantic-html",
+          number: "02",
+          title: "HTML5 الدلالي",
+          subtitle: "Semantic HTML",
+          icon: "fa-sitemap",
+          color: "purple",
+          description: "استخدام الوسوم الصحيحة للمحتوى الصحيح.",
+          lessons: 10,
+          project: "مدونة بسيطة",
+          link: "modules/02-semantic-html.html",
+        },
+        {
+          id: "03-forms-tables-lists",
+          number: "03",
+          title: "النماذج والجداول والقوائم",
+          subtitle: "Forms, Tables & Lists",
+          icon: "fa-table",
+          color: "success",
+          description: "منظومات HTML المتكاملة.",
+          lessons: 12,
+          project: "نموذج تسجيل + جدول",
+          link: "modules/03-forms-tables-lists.html",
+        },
+        {
+          id: "04-css-basics",
+          number: "04",
+          title: "أساسيات CSS",
+          subtitle: "CSS Fundamentals",
+          icon: "fa-palette",
+          color: "warning",
+          description: "Selectors, Box Model, Colors, Fonts.",
+          lessons: 10,
+          project: "بطاقة منتج",
+          link: "modules/04-css-basics.html",
+        },
+        {
+          id: "05-flexbox",
+          number: "05",
+          title: "Flexbox الشامل",
+          subtitle: "Complete Flexbox",
+          icon: "fa-arrows-left-right",
+          color: "accent",
+          description: "نظام التخطيط المرن.",
+          lessons: 14,
+          project: "شريط تنقل متجاوب",
+          link: "modules/05-flexbox.html",
+        },
+        {
+          id: "06-grid",
+          number: "06",
+          title: "CSS Grid",
+          subtitle: "CSS Grid System",
+          icon: "fa-table-cells",
+          color: "primary",
+          description: "نظام الشبكة ثنائي الأبعاد.",
+          lessons: 12,
+          project: "Layout لمجلة",
+          link: "modules/06-grid.html",
+        },
+        {
+          id: "07-positioning",
+          number: "07",
+          title: "فن التموضع",
+          subtitle: "Positioning & Z-Index",
+          icon: "fa-location-crosshairs",
+          color: "danger",
+          description: "static, relative, absolute, fixed, sticky.",
+          lessons: 8,
+          project: "Modal منبثق",
+          link: "modules/07-positioning.html",
+        },
+        {
+          id: "08-responsive-basics",
+          number: "08",
+          title: "التصميم المتجاوب",
+          subtitle: "Responsive Design",
+          icon: "fa-mobile-screen",
+          color: "success",
+          description: "Media Queries, Mobile-First.",
+          lessons: 8,
+          project: "موقع متجاوب",
+          link: "modules/08-responsive-basics.html",
+        },
+        {
+          id: "09-css-variables",
+          number: "09",
+          title: "مقدمة CSS Variables",
+          subtitle: "Custom Properties",
+          icon: "fa-sliders",
+          color: "purple",
+          description: "Custom Properties, var().",
+          lessons: 6,
+          project: "نظام ألوان ديناميكي",
+          link: "modules/09-css-variables-intro.html",
+        },
+      ];
+
+      const PROGRESS_KEY = "webcraft_progress";
+
+      function loadProgress() {
+        return JSON.parse(localStorage.getItem(PROGRESS_KEY) || "{}");
+      }
+
+      function getOverallProgress() {
+        const progress = loadProgress();
+        const completed = Object.values(progress).filter(
+          (p) => p.status === "completed"
+        ).length;
+        return {
+          completed,
+          total: modules.length,
+          percent: Math.round((completed / modules.length) * 100),
+        };
+      }
+
+      function updateOverallProgress() {
+        const { completed, total, percent } = getOverallProgress();
+        document.getElementById("completed-count").textContent = completed;
+        document.getElementById("progress-percent").textContent = percent + "%";
+        document.getElementById("nav-progress").textContent = percent;
+
+        const ring = document.getElementById("progress-ring");
+        const circumference = 2 * Math.PI * 56;
+        const offset = circumference - (percent / 100) * circumference;
+        ring.style.strokeDashoffset = offset;
+      }
+
+      function renderModules() {
+        const grid = document.getElementById("modules-grid");
+        const progress = loadProgress();
+
+        grid.innerHTML = modules
+          .map((mod) => {
+            const userStatus = progress[mod.id]?.status || "available";
+
+            let statusBadge = "";
+            if (userStatus === "completed") {
+              statusBadge = `<span class="absolute top-4 left-4 bg-success text-white text-xs font-bold px-2 py-1 rounded-full flex items-center gap-1"><i class="fa-solid fa-check"></i> مكتمل</span>`;
+            } else if (userStatus === "in-progress") {
+              statusBadge = `<span class="absolute top-4 left-4 bg-warning text-white text-xs font-bold px-2 py-1 rounded-full flex items-center gap-1"><i class="fa-solid fa-spinner"></i> قيد التعلم</span>`;
+            }
+
+            let buttonText = "ابدأ القسم";
+            let buttonClass = "bg-primary hover:bg-sky-600 text-white";
+            if (userStatus === "completed") {
+              buttonText = "مراجعة";
+              buttonClass = "bg-success hover:bg-emerald-600 text-white";
+            } else if (userStatus === "in-progress") {
+              buttonText = "متابعة";
+              buttonClass = "bg-warning hover:bg-amber-600 text-white";
+            }
+
+            return `
+                    <div class="module-card glass rounded-2xl p-6 border border-slate-200 dark:border-slate-700 shadow-sm relative">
+                        ${statusBadge}
+                        <div class="flex items-start justify-between mb-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 bg-${mod.color}/10 rounded-xl flex items-center justify-center">
+                                    <i class="fa-solid ${mod.icon} text-2xl text-${mod.color}"></i>
+                                </div>
+                                <div>
+                                    <div class="text-xs font-bold text-slate-400">القسم ${mod.number}</div>
+                                    <div class="text-xs text-${mod.color}">${mod.subtitle}</div>
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">${mod.title}</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 mb-4 leading-relaxed">${mod.description}</p>
+                        <div class="flex flex-wrap gap-3 mb-4 text-xs">
+                            <div class="flex items-center gap-1 text-slate-500"><i class="fa-solid fa-book"></i><span>${mod.lessons} دروس</span></div>
+                            <div class="flex items-center gap-1 text-slate-500"><i class="fa-solid fa-hammer"></i><span>مشروع: ${mod.project}</span></div>
+                        </div>
+                        <a href="${mod.link}" class="block w-full text-center py-2.5 rounded-xl font-bold transition-all ${buttonClass}">
+                            ${buttonText}
+                        </a>
+                    </div>
+                `;
+          })
+          .join("");
+      }
+
+      function resetProgress() {
+        if (confirm("هل أنت متأكد من إعادة تعيين كل التقدم؟")) {
+          localStorage.removeItem(PROGRESS_KEY);
+          renderModules();
+          updateOverallProgress();
+        }
+      }
+
+      function demoComplete() {
+        const progress = {};
+        modules.forEach((m, i) => {
+          if (i < 3)
+            progress[m.id] = { status: "completed", completedAt: Date.now() };
+          else if (i === 3)
+            progress[m.id] = { status: "in-progress", completedAt: null };
+        });
+        localStorage.setItem(PROGRESS_KEY, JSON.stringify(progress));
+        renderModules();
+        updateOverallProgress();
+      }
+
+      // Initialize
+      document.addEventListener("DOMContentLoaded", () => {
+        renderModules();
+        updateOverallProgress();
+
+        document
+          .getElementById("reset-progress")
+          .addEventListener("click", resetProgress);
+        document
+          .getElementById("demo-complete")
+          .addEventListener("click", demoComplete);
+      });
+
+      // Check if user completed all 9 modules
+      function checkAdvancedUnlock() {
+        const progress = loadProgress();
+        const requiredModules = [
+          "01-html-anatomy",
+          "02-semantic-html",
+          "03-forms-tables-lists",
+          "04-css-basics",
+          "05-flexbox",
+          "06-grid",
+          "07-positioning",
+          "08-responsive-basics",
+          "09-css-variables-intro",
+        ];
+
+        const allCompleted = requiredModules.every(
+          (id) => progress[id]?.status === "completed"
+        );
+
+        if (allCompleted) {
+          const advancedBtn = document.getElementById("advanced-phase-btn");
+          if (advancedBtn) {
+            // Remove locked state
+            advancedBtn.classList.remove(
+              "bg-slate-300",
+              "dark:bg-slate-700",
+              "text-slate-500",
+              "dark:text-slate-400",
+              "cursor-not-allowed"
+            );
+            advancedBtn.disabled = false;
+
+            // Add unlocked state with animation
+            advancedBtn.classList.add(
+              "bg-gradient-to-r",
+              "from-purple",
+              "to-primary",
+              "text-white",
+              "hover:scale-105",
+              "shadow-xl",
+              "shadow-purple/30",
+              "animate-pulse"
+            );
+
+            // Change content
+            advancedBtn.innerHTML = `
+                <i class="fa-solid fa-rocket"></i>
+                <span>ابدأ المرحلة المتقدمة</span>
+                <i class="fa-solid fa-unlock ml-2"></i>
+            `;
+
+            // Add click handler
+            advancedBtn.addEventListener("click", () => {
+              window.location.href = "advanced/advanced.html";
+            });
+
+            // Optional: Show a small notification
+            setTimeout(() => {
+              advancedBtn.scrollIntoView({
+                behavior: "smooth",
+                block: "center",
+              });
+            }, 1000);
+          }
+        }
+      }
+
+      // Call it on page load
+      document.addEventListener("DOMContentLoaded", () => {
+        checkAdvancedUnlock();
+      });
+    </script>
+  </body>
+</html>
